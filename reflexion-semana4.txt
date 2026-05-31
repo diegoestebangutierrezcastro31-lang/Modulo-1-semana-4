@@ -1,0 +1,10 @@
+Pregunta 1
+Respuesga:Node.js es importante porque ayuda a las comunidades
+ a crear sus propias herramientas digitales. Con esta tecnología
+ pueden compartir información, organizar actividades y resolver
+ necesidades de forma más fácil. Además, al ser una tecnología
+ abierta, cualquier persona puede aprender a usarla y mejorar
+ los proyectos. Esto fomenta la colaboración y la participación
+ de más personas. También permite ahorrar costos y tener mayor
+ independencia tecnológica. Por estas razones, Node.js es una
+ herramienta útil para fortalecer las comunidades.
